@@ -1,1 +1,13 @@
-:D
+This plugin has a comprehensive API for getting along with developers! There are two (2) classes in which you should become used to for managing custom arrow trail effects.
+
+---
+### ArrowTrailEvent
+| Method        | Description |
+| ------------- |:-------------:|
+| ArrowTrailEvent#getShooter()      | Returns the Arrow's shooter (always a Player) |
+| ArrowTrailEvent#getArrow()      | Returns the Arrow      |
+| ArrowTrailEvent#getEffect() | Returns the bukkit Effect (can be null) applied to this Arrow      |
+| ArrowTrailEvent#setEffect(org.bukkit.Effect) | Sets the bukkit Effect for this Arrow (will be applied if the event is not cancelled)      |
+| ArrowTrailEvent#isCancelled() | Returns true if the event is cancelled      |
+| ArrowTrailEvent#setCancelled(boolean) | Sets whether the event is cancelled or not      |
+---
