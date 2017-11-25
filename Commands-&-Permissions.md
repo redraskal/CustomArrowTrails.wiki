@@ -1,4 +1,3 @@
-___
 Arguments labeled with <> are required while [] is an optional argument.
 
 | Command                             | Description                                                  |
