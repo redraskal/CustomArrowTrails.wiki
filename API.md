@@ -11,3 +11,13 @@ This plugin has a comprehensive API for getting along with developers! There are
 | ArrowTrailEvent#isCancelled() | Returns true if the event is cancelled      |
 | ArrowTrailEvent#setCancelled(boolean) | Sets whether the event is cancelled or not      |
 ---
+
+---
+### ArrowTrailManager
+| Method        | Description |
+| ------------- |:-------------:|
+| ArrowTrailManager#getArrowTrail(UUID)      | Returns the enabled Arrow Trail effect, if any, returns null if not found |
+| ArrowTrailManager#setArrowTrail(UUID, org.bukkit.Effect)      | Sets the enabled Arrow Trail effect for a player      |
+| ArrowTrailManager#hasPermission(UUID, org.bukkit.Effect) | Returns true if the online player has permission to enable the specified Arrow Trail effect.      |
+| ArrowTrailManager#reloadDataFile() | Reloads the data.yml file      |
+---
