@@ -2,7 +2,7 @@ Arguments labeled with <> are required while [] is an optional argument.
 
 | Command                             | Description                                                  |
 | ----------------------------------- | ------------------------------------------------------------ |
-| /arrowtrail [username] \<partical\> | Toggles the arrow trail particle for you, or another player. |
+| /arrowtrail [username] \<particle\> | Toggles the arrow trail particle for you, or another player. |
 | /arrowtrail list                    | Displays a list of the available particles to use.           |
 | /arrowtrail reload                  | Reloads the data files.                                      |
 
