@@ -11,7 +11,6 @@ This plugin has a comprehensive API for getting along with developers! There are
 | ArrowTrailEvent#isCancelled() | Returns true if the event is cancelled      |
 | ArrowTrailEvent#setCancelled(boolean) | Sets whether the event is cancelled or not      |
 This class is a cancel-able Bukkit event.
----
 
 ---
 ### ArrowTrailManager
