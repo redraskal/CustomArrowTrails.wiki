@@ -10,6 +10,7 @@ This plugin has a comprehensive API for getting along with developers! There are
 | ArrowTrailEvent#setEffect(org.bukkit.Effect) | Sets the bukkit Effect for this Arrow (will be applied if the event is not cancelled)      |
 | ArrowTrailEvent#isCancelled() | Returns true if the event is cancelled      |
 | ArrowTrailEvent#setCancelled(boolean) | Sets whether the event is cancelled or not      |
+
 This class is a cancel-able Bukkit event.
 
 ---
@@ -20,6 +21,7 @@ This class is a cancel-able Bukkit event.
 | ArrowTrailManager#setArrowTrail(UUID, org.bukkit.Effect)      | Sets the enabled Arrow Trail effect for a player      |
 | ArrowTrailManager#hasPermission(UUID, org.bukkit.Effect) | Returns true if the online player has permission to enable the specified Arrow Trail effect.      |
 | ArrowTrailManager#reloadDataFile() | Reloads the data.yml file      |
+
 This class can be accessed through `CustomArrowTrails.getPlugin(CustomArrowTrails.class).getArrowTrailManager();`
 ---
 
