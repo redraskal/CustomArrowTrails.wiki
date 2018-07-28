@@ -12,5 +12,5 @@ If you do end up finding a bug, please create a new issue [here](https://github.
 ___
 Now, for some general information about CustomArrowTrails:
 
-* Supported MC Versions: 1.8 (may work in other versions, but has not been fully tested outside of 1.8)
+* Supported MC Versions: 1.13 (please use v1.0 for 1.8 support)
 * License: MIT
