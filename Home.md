@@ -2,7 +2,7 @@
 
 Relevant Links:
 
-* [Spigot Page](https://www.spigotmc.org/resources/customarrowtrails-1-8-x-fully-supported.49969/)
+* [Spigot Page](https://www.spigotmc.org/resources/customarrowtrails-1-13-support.49969/)
 * [Github Page](https://github.com/redraskal/CustomArrowTrails)
 * [Config File](https://github.com/redraskal/CustomArrowTrails/blob/master/src/main/resources/config.yml)
 ___
