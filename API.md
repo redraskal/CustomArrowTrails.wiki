@@ -6,8 +6,8 @@ This plugin has a comprehensive API for getting along with developers! There are
 | ------------- |:-------------:|
 | ArrowTrailEvent#getShooter()      | Returns the Arrow's shooter (always a Player) |
 | ArrowTrailEvent#getArrow()      | Returns the Arrow      |
-| ArrowTrailEvent#getEffect() | Returns the bukkit Effect (can be null) applied to this Arrow      |
-| ArrowTrailEvent#setEffect(org.bukkit.Effect) | Sets the bukkit Effect for this Arrow (will be applied if the event is not cancelled)      |
+| ArrowTrailEvent#getEffect() | Returns the bukkit Particle (can be null) applied to this Arrow      |
+| ArrowTrailEvent#setEffect(org.bukkit.Particle) | Sets the bukkit Particle for this Arrow (will be applied if the event is not cancelled)      |
 | ArrowTrailEvent#isCancelled() | Returns true if the event is cancelled      |
 | ArrowTrailEvent#setCancelled(boolean) | Sets whether the event is cancelled or not      |
 
@@ -18,8 +18,8 @@ This plugin has a comprehensive API for getting along with developers! There are
 | Method        | Description |
 | ------------- |:-------------:|
 | ArrowTrailManager#getArrowTrail(UUID)      | Returns the enabled Arrow Trail effect, if any, returns null if not found |
-| ArrowTrailManager#setArrowTrail(UUID, org.bukkit.Effect)      | Sets the enabled Arrow Trail effect for a player      |
-| ArrowTrailManager#hasPermission(UUID, org.bukkit.Effect) | Returns true if the online player has permission to enable the specified Arrow Trail effect.      |
+| ArrowTrailManager#setArrowTrail(UUID, org.bukkit.Particle)      | Sets the enabled Arrow Trail effect for a player      |
+| ArrowTrailManager#hasPermission(UUID, org.bukkit.Particle) | Returns true if the online player has permission to enable the specified Arrow Trail effect.      |
 | ArrowTrailManager#reloadDataFile() | Reloads the data.yml file      |
 
 #### This class can be accessed through `CustomArrowTrails.getPlugin(CustomArrowTrails.class).getArrowTrailManager();`
